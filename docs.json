@@ -17,7 +17,10 @@
       {
         "group": "Getting started",
         "pages": [
-          "index"
+          "index",
+          "getting-started/onboarding",
+          "getting-started/dashboard",
+          "getting-started/profile-settings"
         ]
       },
       {
@@ -28,23 +31,44 @@
         ]
       },
       {
+        "group": "Posting",
+        "pages": [
+          "posting/create-post",
+          "posting/my-posts",
+          "posting/approval-queue",
+          "posting/post-evaluator"
+        ]
+      },
+      {
+        "group": "Company Page",
+        "pages": [
+          "company-page/company-feed",
+          "company-page/engagement"
+        ]
+      },
+      {
         "group": "Content Library",
         "pages": [
           "content-library/content-management",
-          "content-library/searching-filtering"
+          "content-library/searching-filtering",
+          "content-library/import-from-linkedin",
+          "content-library/recommended-content"
         ]
       },
       {
         "group": "Organization Settings",
         "pages": [
           "organization-settings/admin",
-          "organization-settings/user-roles"
+          "organization-settings/user-roles",
+          "organization-settings/plans-and-usage",
+          "organization-settings/invite-link"
         ]
       },
       {
         "group": "Analytics",
         "pages": [
-          "analytics/analytics"
+          "analytics/analytics",
+          "analytics/leaderboard"
         ]
       },
       {

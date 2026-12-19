@@ -1,80 +1,75 @@
 ---
 title: "User Roles & Permissions"
-description: "Shimmer uses a comprehensive role-based access control system to ensure the right people have the right access to platform features. This system maintains security while enabling effective collaboration between sales and marketing teams.
-"
+description: "How Shimmer's two role settings, job role and organization role, decide what each person can see and do."
+keywords:
+  - "roles"
+  - "permissions"
+  - "admin"
+  - "sales"
+  - "marketing"
+  - "access"
 ---
 
-## **Role Hierarchy**
+Every Shimmer user has two separate role settings:
 
-### **Sales Role**
+| Setting | Options | What it controls |
+| --- | --- | --- |
+| **Job role** | Sales or Marketing | Content tools: uploading, editing, and recommending content |
+| **Organization role** | Member or Admin | Organization tools: users, settings, billing, approvals, and analytics |
 
-**Primary Purpose**: Content consumption and sharing for sales activities
+For example, a marketing user can be a member or an admin. Only organization admins can change someone's roles, from **Settings → Users**.
 
-**Core Capabilities**
+## What Everyone Can Do
 
-- Browse and search the Content Library
-- Copy content to clipboard for manual sharing
-- Post content directly to LinkedIn
-- Bookmark favorite content for quick access
-- Participate in leaderboard activities
+All users, whatever their roles, can:
 
-**Navigation Access**
+- View the [Dashboard](/getting-started/dashboard) and share recommended posts
+- Browse, search, and [bookmark](/content-library/recommended-content#bookmarks) content in the Content Library
+- Share content to LinkedIn or copy it to the clipboard
+- Write, schedule, and draft their own posts with [Create Post](/posting/create-post)
+- Track their own posts in [My Posts](/posting/my-posts)
+- Use the [Post Evaluator](/posting/post-evaluator)
+- Comment on and reshare company posts from the [Company Feed](/company-page/company-feed)
+- View [Engagement](/company-page/engagement) and the [Leaderboard](/analytics/leaderboard)
+- Manage their own [profile and LinkedIn connection](/getting-started/profile-settings)
 
-- Dashboard
-- Content Library (full access)
-- Leaderboard (participation and viewing)
-- Profile settings (personal information management)
+## Job Role Permissions
 
-**Restrictions**
+### Sales
 
-- Cannot upload new content
-- Cannot edit existing content
-- Cannot access Analytics dashboard
-- Cannot manage users or organizational settings
-- Cannot set recommended content
+Sales users use and share content. They can't upload, edit, delete, or recommend content.
 
-### **Marketing Role**
+### Marketing
 
-**Primary Purpose**: Content creation, management, and sales team enablement
+Marketing users can do everything sales users can, plus:
 
-**Core Capabilities**
-
-- All Sales role permissions and features
-- Complete content consumption and sharing capabilities
-- Upload new content to the platform
-- Create and manage content variations
-- Edit existing content (titles, descriptions, categories, tags)
+- Upload new content from the **Upload Content** page
+- Edit content (titles, descriptions, categories, tags) and create variations
 - Delete content
-- Set recommended content
+- [Recommend content](/content-library/recommended-content) for the day or week
+- [Import posts from LinkedIn](/content-library/import-from-linkedin)
+- Save team comment suggestions in the [Company Feed](/company-page/company-feed#team-suggestions)
 
-**Navigation Access**
+## Organization Role Permissions
 
-- Dashboard
-- Upload Content page (exclusive access)
-- Content Library (full access)
-- Leaderboard (participation and viewing)
-- Profile settings (personal information management)
+### Member
 
-### **Organization Admin**
+Members get the permissions of their job role and nothing more.
 
-**Primary Purpose**: Platform administration and organizational oversight
+### Admin
 
-**Complete Access**
+Admins also manage the organization:
 
-- All Marketing role permissions and features
-- Full platform administrative capabilities
-- Organizational management and oversight
+- **Users:** invite people, share an [invite link](/organization-settings/invite-link), change roles, and remove users
+- **Approvals:** turn on post approval and review posts in the [Approval Queue](/posting/approval-queue)
+- **Analytics:** open the [Analytics](/analytics/analytics) dashboard
+- **Content setup:** manage categories and tags
+- **Integrations:** connect the LinkedIn Company Page, [Slack, and Microsoft Teams](/connections/slack-and-microsoft-teams-integration)
+- **Settings:** set the organization timezone, leaderboard point values, and other options
+- **Billing:** view [plans and usage](/organization-settings/plans-and-usage) and manage billing
+- **Posting for others:** post and schedule as teammates who opt in (see [Post On Behalf Of Team Members](/solutions/posting-on-behalf-of-team-members))
+- **Recommendations and imports:** recommend content and import from LinkedIn, even without the marketing job role
 
-**User Management**
-
-- Invite new users to the organization
-- Manage user roles and permissions
-- Remove users from the organization
-- View all user activity and engagement
-
-**Administrative Features**
-
-- Access to Analytics dashboard with comprehensive insights
-- Category management (create, edit, delete, assign colors)
-- Tag library management and organization
-- Feature settings and platform configuration
+<Note>
+  When someone is removed from your organization, the content they uploaded stays in the Content Library. Only their personal activity, such as bookmarks and shares, is removed.
+</Note>

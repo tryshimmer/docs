@@ -1,0 +1,71 @@
+---
+title: "Leaderboard"
+description: "How the Shimmer Leaderboard ranks your team and how points are earned."
+keywords: ["leaderboard", "points", "score", "gamification", "ranking"]
+---
+
+The Leaderboard ranks everyone in your organization by their activity. Anyone can view it from **Leaderboard** in the sidebar.
+
+## Filters
+
+- **Time period:** This Week, This Month, or All Time
+- **View:** Overall, Shares, Content, or Engagement
+
+The top three appear on a podium, followed by a table of everyone else.
+
+## How Rankings Work
+
+| View | Ranked by |
+| --- | --- |
+| Overall | Score: (content created × 10) + (shares × 5) + (content views × 1) |
+| Content | Number of content items created |
+| Shares | Number of shares |
+| Engagement | Share rate: shares ÷ views × 100 |
+
+Try it:
+
+<ScoreCalculator />
+
+## Company Page Engagement Points
+
+When a teammate likes or comments on one of your company page posts, Shimmer awards points:
+
+| Action | Default points |
+| --- | --- |
+| Like | 5 |
+| Comment | 10 |
+
+Admins can change these values in **Settings → Organization** (any whole number, 0 or higher).
+
+<Note>New point values only apply to future activity. Points already awarded don't change.</Note>
+
+For likes and comments to count, the company page and the teammate's personal LinkedIn account must both be connected. See [Engagement](/company-page/engagement).
+
+export const ScoreCalculator = () => {
+  const [content, setContent] = React.useState(2);
+  const [shares, setShares] = React.useState(6);
+  const [views, setViews] = React.useState(40);
+  const score = content * 10 + shares * 5 + views;
+  const rate = views > 0 ? Math.round((shares / views) * 1000) / 10 : 0;
+  const field = (label, value, set) => (
+    <label className="flex flex-col gap-1 text-sm">
+      <span className="text-zinc-600 dark:text-zinc-400">{label}</span>
+      <input type="number" min="0" value={value} onChange={(e) => set(Math.max(0, Number(e.target.value) || 0))} className="rounded-md border border-zinc-300 dark:border-zinc-700 bg-transparent px-2 py-1 w-28" />
+    </label>
+  );
+  return (
+    <div className="not-prose rounded-xl border border-zinc-200 dark:border-zinc-800 p-4 flex flex-wrap items-end gap-6">
+      {field("Content created", content, setContent)}
+      {field("Shares", shares, setShares)}
+      {field("Content views", views, setViews)}
+      <div className="text-sm">
+        <div className="text-zinc-600 dark:text-zinc-400">Overall score</div>
+        <div className="text-2xl font-semibold">{score}</div>
+      </div>
+      <div className="text-sm">
+        <div className="text-zinc-600 dark:text-zinc-400">Share rate</div>
+        <div className="text-2xl font-semibold">{rate}%</div>
+      </div>
+    </div>
+  );
+};
